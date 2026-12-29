@@ -27,7 +27,7 @@ The website is built with plain **HTML, CSS, and JavaScript**, includes Portugue
 
 ## Visual identity
 
-The site uses the [Jade Insight Personal Site](https://github.com/ruialexrib/jade-insight-personal-site) theme, inspired by [DenariusAI](https://github.com/ruialexrib/denarius-ai): navy, emerald accents, light backgrounds, and understated cards. All personal content, the bilingual pages, blog links, and original routes are retained.
+The site uses the [Jade Insight Personal Site](https://github.com/ruialexrib/jade-insight-personal-site) theme, inspired by [DenariusAI](https://github.com/ruialexrib/denarius-ai): navy, emerald accents, light backgrounds, and understated cards. All personal content, the bilingual pages, blog links, and original routes are retained. The [DM Sans](https://github.com/google/fonts/tree/main/ofl/dmsans) variable font is self-hosted in `assets/fonts/` under the SIL Open Font License 1.1.
 
 ## Highlights
 
