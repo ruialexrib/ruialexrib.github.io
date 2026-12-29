@@ -25,6 +25,10 @@ The website is built with plain **HTML, CSS, and JavaScript**, includes Portugue
 
 ---
 
+## Visual identity
+
+The site uses the [Jade Insight Personal Site](https://github.com/ruialexrib/jade-insight-personal-site) theme, inspired by [DenariusAI](https://github.com/ruialexrib/denarius-ai): navy, emerald accents, light backgrounds, and understated cards. All personal content, the bilingual pages, blog links, and original routes are retained.
+
 ## Highlights
 
 - Portuguese and English versions
@@ -57,7 +61,7 @@ ruialexrib.github.io/
 │   └── index.html      # Portuguese external-article index
 ├── en/                 # English website and blog
 ├── assets/             # Images, icons and visual assets
-├── *.css               # Website styles
+├── styles.css          # Shared Jade Insight theme
 ├── script.js           # Client-side interactions
 ├── LICENSE
 └── README.md
